@@ -4,8 +4,6 @@
 
 We released the [Tokens API](https://github.com/amzn/selling-partner-api-models/blob/main/models/tokens-api-model/tokens_2021-03-01.json) and all the details are available via our [GitHub Announcement](https://github.com/amzn/selling-partner-api-docs/issues/563).
 
-Developers whose SP-API applications use Direct-to-Consumer Fulfillment, Tax, Shipping, or Reports use cases must use the new Tokens API for select operations and report types.
-
 ### Catalog Items API
 **Version: 2020-112-01**
 **new version**

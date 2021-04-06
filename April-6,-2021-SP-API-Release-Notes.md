@@ -1,5 +1,3 @@
-## April 6, 2021
-
 ### Catalog Items API
 **Version: 2020-112-01**
 **new version**

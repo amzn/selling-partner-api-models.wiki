@@ -2,7 +2,9 @@
 **Version: 2020-112-01**
 **new version**
 
-A new version of the Catalog Items API is now available. This version features the `GET /items/{asin}` operation and allows brand owners to fetch ASIN details including brand owned content on the product detail page (such as product title, product images, features and benefits bullet points), sales rank information, and vendor specific information like replenishment category.
+A new version of the [Catalog Items API](https://github.com/amzn/selling-partner-api-models/blob/main/models/catalog-items-api-model/catalogItems_2020-12-01.json) is now available. This version features the `GET /items/{asin}` operation and allows brand owners to fetch ASIN details including brand owned content on the product detail page (such as product title, product images, features and benefits bullet points), sales rank information, and vendor specific information like replenishment category.
+
+To learn more, see the Catalog Items API [Reference](https://github.com/amzn/selling-partner-api-docs/blob/main/references/catalog-items-api/catalogItems_2020-12-01.md) and [ Use Case Guide](https://github.com/amzn/selling-partner-api-docs/blob/main/guides/en-US/use-case-guides/catalog-items-api-use-case-guide/catalog-items-use-case-guide_2020-12-01.md). 
 
 
 ### Reports API
@@ -30,6 +32,8 @@ The report is refreshed weekly, and includes the following fields:
 - **b2bSalesRank**: The sales rank of the product, at the Category level, based only on Amazon Business customer purchases.
 - **reviewCount**: The total number of customer reviews on each product.
 
+For details, see the [Report type String Array Values](https://github.com/amzn/selling-partner-api-docs/blob/main/references/reports-api/reportType_string_array_values.md).
+
 **GET_B2B_PRODUCT_OPPORTUNITIES_NOT_YET_ON_AMAZON**
 
 Using a combination of Amazon Business customer demand signals including search data, requests for quotes, and customer submitted product lists we’ve compiled a list of products that are in demand, but are not yet on Amazon. Each report offers 1,000 recommendations. 
@@ -46,6 +50,8 @@ The report is refreshed weekly, and includes the following fields:
 - **isbn**: The International Standard Book Number, or ISBN, of each product.
 - **initialB2bBuyerRequestedDate**: The date we learned this product may not be on Amazon as the result of a customer request.
 
+For details, see the [Report type String Array Values](https://github.com/amzn/selling-partner-api-docs/blob/main/references/reports-api/reportType_string_array_values.md).
+
 #### Account Health Seller Performance Report
 
 We've added a new reportType: GET_V2_SELLER_PERFORMANCE_REPORT to the [Reports API](https://github.com/amzn/selling-partner-api-models/blob/main/models/reports-api-model/reports_2020-09-04.json) for all marketplaces.
@@ -53,4 +59,6 @@ We've added a new reportType: GET_V2_SELLER_PERFORMANCE_REPORT to the [Reports A
 The previous Seller Performance Report (_GET_V1_SELLER_PERFORMANCE_REPORT_ available via Amazon MWS) only displayed Product Authenticity, Product Safety, and Product Condition. 
 
 The new reportType in SP-API provides details about all the current performance metrics and policies on the Seller Central Account Health page. 
+
+For details, see the [Report type String Array Values](https://github.com/amzn/selling-partner-api-docs/blob/main/references/reports-api/reportType_string_array_values.md).
 

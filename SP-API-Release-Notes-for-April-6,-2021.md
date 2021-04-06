@@ -2,7 +2,7 @@
 **Version: 2020-03-01**
 **new API**
 
-We released the [Tokens API](https://github.com/amzn/selling-partner-api-models/blob/main/models/tokens-api-model/tokens_2021-03-01.json) and all the details are available via our [GitHub Announcement](https://github.com/amzn/selling-partner-api-docs/issues/563).
+We released the [Tokens API](https://github.com/amzn/selling-partner-api-models/blob/main/models/tokens-api-model/tokens_2021-03-01.json). Detailed information about this release is available via our [GitHub Announcement](https://github.com/amzn/selling-partner-api-docs/issues/563).
 
 ### Catalog Items API
 **Version: 2020-112-01**

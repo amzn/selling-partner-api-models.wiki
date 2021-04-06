@@ -1,5 +1,12 @@
 ## April 6, 2021
 
+### Catalog Items API
+**Version: 2020-112-01**
+**new version**
+
+A new version of the Catalog Items API is now available. This version features the `GET /items/{asin}` operation and allows brand owners to fetch ASIN details including brand owned content on the product detail page (such as product title, product images, features and benefits bullet points), sales rank information, and vendor specific information like replenishment category.
+
+
 ### Reports API
 **Version: 2020-09-04**
 **minor update**
@@ -40,4 +47,12 @@ The report is refreshed weekly, and includes the following fields:
 - **modelNumber**: The Model Number of the product.
 - **isbn**: The International Standard Book Number, or ISBN, of each product.
 - **initialB2bBuyerRequestedDate**: The date we learned this product may not be on Amazon as the result of a customer request.
+
+#### Account Health Seller Performance Report
+
+We've added a new reportType: GET_V2_SELLER_PERFORMANCE_REPORT to the [Reports API](https://github.com/amzn/selling-partner-api-models/blob/main/models/reports-api-model/reports_2020-09-04.json) for all marketplaces.
+
+The previous Seller Performance Report (_GET_V1_SELLER_PERFORMANCE_REPORT_ available via Amazon MWS) only displayed Product Authenticity, Product Safety, and Product Condition. 
+
+The new reportType in SP-API provides details about all the current performance metrics and policies on the Seller Central Account Health page. 
 
